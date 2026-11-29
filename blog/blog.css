@@ -123,3 +123,7 @@ footer p+p{margin-top:8px}
  .prose table{font-size:14px}
  .prose th,.prose td{padding:8px 9px}
 }
+
+/* 2026-11-30 칼럼 재구성: 작업 사진 갤러리 */
+.prose .gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:10px;margin:26px 0}
+.prose .gal img{width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
