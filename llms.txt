@@ -89,7 +89,7 @@
 - FORGED, 단조와 주조 아이언은 무엇이 다른가 — FORGED 표시의 뜻과 단조·주조 아이언의 장단점. 라이각 밴딩 가능 여부까지. (2026.05.12) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/forged-iron/
 - 드라이버 1인치를 자르면 스윙웨이트 6포인트, CPM은 어떻게 될까 — PGA 평균 44.5인치 vs 기성품 46인치. 1인치 커팅의 스윙웨이트·CPM 변화와 반박 3가지. (2026.03.11) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/amateur-driver-length/
 - 드라이버 슬리브, 브랜드별로 로프트와 라이가 이렇게 바뀝니다 — 타이틀 슈어핏·캘러웨이 옵티핏·핑·테일러메이드 슬리브 조절법과 슬라이스 보정 세팅. (2026.03.05) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-sleeve/
-- 볼스피드 75 이하라면 9도 드라이버는 손해입니다 — 볼스피드 75 이하, 티샷 14개 중 3개 이상 잃는다면 9도는 손해. 로프트와 관용성·백스핀. (2026.02.17) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft/
+- 9도 드라이버, 볼스피드와 미스 빈도로 보는 선택 기준 — 볼스피드 75 이하, 티샷 14개 중 3개 이상 잃는다면 9도는 손해. 로프트와 관용성·백스핀. (2026.02.17) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft/
 - 스윙웨이트, 줄자와 주방 저울로 직접 재는 방법 — 줄자와 저울로 스윙웨이트 재는 공식과 실측 예시. 2g당 1포인트, D2.0 통일 작업. (2026.02.07) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/swingweight-measure/
 - 키가 큰 골퍼의 아이언 길이, 길게 만드는 것과 그 대가 — 키 큰 골퍼의 아이언 길이. 표준 길이표와 0.25~0.5인치 조정, 길게 할 때의 무게 한계. (2026.02.02) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-length-tall/
 
@@ -126,7 +126,7 @@
 - 암락퍼터, 그립만 길게 끼우면 안 됩니다 — 그립만으로는 안 됩니다. 길이·로프트·라이각을 함께 바꾸는 오딧세이 투볼텐 암락 개조. (2026.07.15) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/odyssey-armlock/
 - 제로토크 퍼터를 40인치 암락으로, 리샤프팅을 고른 이유 — 제로토크 퍼터를 40인치 암락으로. 리샤프팅을 고른 이유와 라이 79도·로프트 7도. (2026.07.04) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/odyssey-zero-torque-armlock/
 - 퍼터 길이 연장과 브룸스틱, 연장봉 소재부터 다릅니다 — 퍼터 36~38인치 연장과 40인치 브룸스틱. 연장봉 소재, 카운터밸런스, 그립 체결. (2025.12.09) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/putter-length-broomstick/
-- 암락퍼터, 그립만 길게 끼우면 안 되는 이유 — 암락퍼터 길이·로프트·라이각 기준과 연장·리샤프팅 차이, 실제 개조 사례 모음. (2025.11.03) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/armlock-fitting-guide/
+- 암락퍼터로 바꿀 때 정하는 세 가지: 길이·로프트·라이각 — 암락퍼터 길이·로프트·라이각 기준과 연장·리샤프팅 차이, 실제 개조 사례 모음. (2025.11.03) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/armlock-fitting-guide/
 
 ### 클럽 수리 (6편)
 - 퍼터 라이각·로프트, 재고 꺾고 다시 재는 이유 — 퍼터 전용 밴딩기로 라이각·로프트를 재고 꺾고 다시 재는 과정과 방향 오차 이야기. (2026.07.25) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/putter-bending/
