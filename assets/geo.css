@@ -133,6 +133,15 @@ table.dt .num{white-space:nowrap;font-variant-numeric:tabular-nums}
   .kfig b{font-size:22px}
   .recent a{flex-direction:column;gap:2px}
   .recent a time{width:auto}
-  table.dt{font-size:14.5px}
   .citebox{padding:18px}
+
+  /* 표는 가로 스크롤 대신 세로로 펼침 */
+  table.dt{min-width:0;font-size:15px}
+  table.dt thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  table.dt tr{display:block;padding:13px 0;border-bottom:1px solid var(--line)}
+  table.dt th,table.dt td{display:block;border:0;padding:1px 0}
+  table.dt tbody th{width:auto;font-size:16px;margin-bottom:3px}
+  table.dt td{color:#4a5561}
+  table.dt td.num{white-space:normal}
+  .tblwrap{overflow-x:visible}
 }
