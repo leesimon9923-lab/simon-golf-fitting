@@ -1,0 +1,103 @@
+:root{
+  --blue:#2a8cf0; --blue-d:#1668c9; --ink:#222; --text:#333; --muted:#777;
+  --line:#e6e8eb; --soft:#f5f7fa; --dark:#0e1a24; --dark2:#13212d;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#fff;color:var(--text);font-family:Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;line-height:1.7;font-size:17px;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.b{color:var(--blue)}
+
+/* header */
+header.top{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px;color:var(--ink);letter-spacing:-.4px}
+.logo i{width:30px;height:30px;border-radius:8px;background:var(--blue);display:grid;place-items:center;font-style:normal;font-size:16px;color:#fff}
+nav{display:flex;gap:28px;font-size:15px;font-weight:600;color:var(--ink)}
+nav a:hover{color:var(--blue)}
+
+/* blog hero / list */
+.bhero{padding:72px 0 40px;border-bottom:1px solid var(--line)}
+.bhero .label{color:var(--blue);font-weight:700;font-size:15px;letter-spacing:.5px}
+.bhero h1{font-size:clamp(30px,4.6vw,44px);font-weight:800;color:var(--ink);letter-spacing:-1.2px;line-height:1.35;margin-top:8px}
+.bhero p{margin-top:14px;color:#555;font-size:18px;max-width:680px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.chips a{font-size:15px;font-weight:600;color:#555;border:1px solid var(--line);border-radius:999px;padding:8px 16px;background:#fff}
+.chips a:hover{border-color:var(--blue);color:var(--blue)}
+
+.catsec{padding:56px 0 8px}
+.catsec h2{font-size:24px;color:var(--ink);letter-spacing:-.6px;display:flex;align-items:center;gap:12px}
+.catsec h2 span{font-size:14px;color:var(--blue);font-weight:700;background:#eaf4ff;border-radius:999px;padding:3px 10px}
+.catsec p.desc{color:var(--muted);font-size:16px;margin-top:6px}
+
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:28px}
+.pcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#fff;transition:box-shadow .2s,transform .2s}
+.pcard:hover{box-shadow:0 10px 28px rgba(20,40,70,.10);transform:translateY(-2px)}
+.pcard .thumb{aspect-ratio:16/10;background:var(--soft);overflow:hidden}
+.pcard .thumb img{width:100%;height:100%;object-fit:cover}
+.pcard .in{padding:20px 20px 24px;display:flex;flex-direction:column;gap:8px;flex:1}
+.pcard .c{font-size:13px;color:var(--blue);font-weight:700}
+.pcard h3{font-size:19px;line-height:1.45;color:var(--ink);letter-spacing:-.4px;font-weight:800}
+.pcard p{font-size:15px;color:#666;line-height:1.65}
+.pcard time{font-size:13px;color:#999;margin-top:auto;padding-top:6px}
+
+/* article */
+.article{padding:40px 0 0}
+.crumb{font-size:14px;color:var(--muted);padding:0 0 24px}
+.crumb a:hover{color:var(--blue)}
+article{max-width:760px;margin:0 auto}
+article .cat{color:var(--blue);font-weight:700;font-size:15px}
+article h1{font-size:clamp(27px,3.8vw,38px);font-weight:800;color:var(--ink);letter-spacing:-1px;line-height:1.4;margin-top:8px}
+article .meta{color:#999;font-size:15px;margin-top:14px;padding-bottom:26px;border-bottom:1px solid var(--line)}
+.prose{margin-top:30px;font-size:17.5px;line-height:1.95;color:#333}
+.prose p{margin:0 0 20px}
+.prose blockquote{margin:30px 0;padding:22px 26px;background:var(--soft);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;color:#2b3a48;font-size:17px;line-height:1.8}
+.prose blockquote p{margin:0}
+.prose figure{margin:30px 0}
+.prose figure img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.prose hr{border:0;border-top:1px solid var(--line);margin:40px 0}
+.videonote{font-size:15px;color:#55708a;background:#eaf4ff;border-radius:12px;padding:14px 18px;margin:0 0 20px}
+.videonote a{color:var(--blue-d);text-decoration:underline;text-underline-offset:3px}
+.prose .shoplink a{display:inline-block;background:#eaf4ff;border:1px solid #cfe6ff;color:var(--blue-d);font-weight:700;font-size:15px;line-height:1.5;padding:13px 16px;border-radius:12px}
+.prose .extlink a{color:var(--blue-d);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.origin{margin-top:44px;font-size:14px;color:#999}
+.origin a{text-decoration:underline;text-underline-offset:3px}
+
+/* related */
+.related{margin:64px 0 0;padding-top:40px;border-top:1px solid var(--line)}
+.related h2{font-size:22px;color:var(--ink);letter-spacing:-.5px}
+.related .grid{grid-template-columns:repeat(3,1fr);gap:18px;margin-top:20px}
+.related .pcard h3{font-size:17px}
+.related .pcard p{display:none}
+.related .pcard .in{padding:16px 16px 18px}
+
+/* cta */
+.cta{margin:56px 0 0;background:var(--dark);color:#dfe6ec;border-radius:22px;padding:38px 34px}
+.cta .label{color:#5fb0ff;font-weight:700;font-size:14px;letter-spacing:.5px}
+.cta h2{color:#fff;font-size:clamp(22px,3vw,28px);font-weight:800;letter-spacing:-.6px;margin-top:8px}
+.cta p{font-size:16px;line-height:1.75;margin-top:12px;color:#b9c7d3}
+.cta .btns{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.cta .btn{display:block;text-align:center;font-weight:800;font-size:16px;padding:16px;border-radius:12px}
+.cta .btn.blue{background:var(--blue);color:#fff}
+.cta .btn.line{border:1.5px solid #33475a;color:#fff}
+.cta .addr{font-size:13px;color:#8fa1b1;margin-top:16px}
+
+footer{background:var(--dark);color:#8fa1b1;font-size:14px;padding:44px 0 60px;margin-top:80px}
+footer b{color:#fff}
+footer a:hover{color:#fff}
+footer p+p{margin-top:8px}
+
+@media (max-width:900px){
+  nav{display:none}
+  .grid{grid-template-columns:repeat(2,1fr);gap:18px}
+  .related .grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .grid{grid-template-columns:1fr}
+  .cta{padding:28px 22px}
+  .cta .btns{grid-template-columns:1fr}
+  .prose{font-size:17px}
+}

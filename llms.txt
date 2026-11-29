@@ -12,11 +12,37 @@
 ## 가격 (2026년 11월 기준)
 - GC쿼드 측정 시타: 3만 원 (구매 시 차감)
 - 샤프트 커팅: 2만 원
+- 클럽 점검(길이·CPM·스윙웨이트·라이·로프트): 한 자루 5,000원
 - 리샤프팅·그립·스윙웨이트·암락퍼터: 모델별 상담
 
 ## 교환·A/S
 - 샤프트 강도 교환: 수령 후 14일, 1회, 같은 모델 안에서 강도만, 고객은 택배비만
 - A/S 1년: 팁 파손 무상 교환, 버트·미드 파손 판매가 50%
+
+## 칼럼·블로그 (홈페이지)
+- 칼럼 전체: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/
+- 드라이버 길이, 샤프트보다 길이를 먼저 보는 이유: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-length-caution/
+- 아마추어 드라이버 길이, 편견을 고쳐드리겠습니다: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/amateur-driver-length/
+- 9도 드라이버, 아마추어에게 왜 안 맞을까: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft/
+- 드라이버 슬리브 조절 방법(타이틀·캘러웨이·핑): https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-sleeve/
+- 두꺼운 그립의 장점과 단점: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/grip-thickness/
+- 단조(FORGED)와 주조 아이언 차이: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/forged-iron/
+- 미오야마 샤프트 CPM 측정과 시타: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/miyoyama-shaft/
+- 벤투스 TR 시타 후 구매: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/ventus-tr/
+- 아이언 샤프트 40종 시타 사례: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-shaft-40/
+- 정세희 프로 페루가 TSS 5S 제작기: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/peruga-tss-5s/
+- 포틴 3번 유틸 페루가 수리 사례: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/peruga-utility-repair/
+- 아이언 라이각 조정과 다이내믹 라이: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-lie-angle/
+- 골프 엘보에 스틸파이버 H투어: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/steelfiber-elbow/
+- 클럽 점검 서비스(한 자루 5,000원): https://leesimon9923-lab.github.io/simon-golf-fitting/blog/club-check/
+- 점보맥스 그립 장점과 단점: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/jumbomax-grip/
+- 캐비어 싸이클론 그립 교환 후기: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/caviar-cyclone-grip/
+- 골프프라이드 CP 그립 교체: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/golfpride-cp-grip/
+- 스파이더 암락퍼터 개조(연장과 리샤프팅): https://leesimon9923-lab.github.io/simon-golf-fitting/blog/spider-armlock/
+- 오딧세이 투볼텐 암락 개조: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/odyssey-armlock/
+- 퍼터 라이각·로프트 밴딩: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/putter-bending/
+- 드라이버 샤프트 부러짐 연장 수리: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-shaft-repair/
+- 매장 확장 이전 안내: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/store-move/
 
 ## 링크
 - 홈페이지: https://leesimon9923-lab.github.io/simon-golf-fitting/

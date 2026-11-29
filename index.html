@@ -199,6 +199,19 @@ h2.big{font-size:clamp(30px,4.6vw,48px);font-weight:800;color:var(--ink);letter-
 .term span{font-size:15px;color:#555}
 .band .small{font-size:14px;color:#55708a;margin-top:18px}
 
+/* blog teaser */
+.bcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:56px}
+.bcard{display:flex;flex-direction:column;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 2px 0 var(--line);transition:transform .2s,box-shadow .2s}
+.bcard:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(20,40,70,.10)}
+.bcard .th{aspect-ratio:16/10;background:var(--soft);overflow:hidden}
+.bcard .th img{width:100%;height:100%;object-fit:cover}
+.bcard .tx{padding:18px 18px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.bcard .tx small{color:var(--blue);font-weight:700;font-size:13px}
+.bcard .tx b{font-size:17px;color:var(--ink);line-height:1.45;letter-spacing:-.3px}
+.bcard .tx span{font-size:14px;color:#777}
+.morebtn{display:block;width:fit-content;margin:36px auto 0;border:1.5px solid var(--line);border-radius:999px;padding:14px 28px;font-weight:800;font-size:16px;color:var(--ink)}
+.morebtn:hover{border-color:var(--blue);color:var(--blue)}
+
 /* cases */
 .quotes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:64px}
 .quote{border-radius:20px;background:var(--dark2);color:#fff;padding:36px}
@@ -245,6 +258,7 @@ footer b{color:#fff}
   .shots{grid-template-columns:repeat(2,1fr)}
   .flow{grid-template-columns:1fr 1fr}
   .about{grid-template-columns:1fr;gap:32px}
+  .bcards{grid-template-columns:1fr}
   .about img{max-width:420px}
   .terms{grid-template-columns:1fr 1fr}
 }
@@ -278,6 +292,7 @@ footer b{color:#fff}
       <a href="#process">피팅 과정</a>
       <a href="#price">가격</a>
       <a href="#faq">자주 묻는 질문</a>
+      <a href="blog/">칼럼·블로그</a>
       <a href="#location">오시는 길</a>
     </nav>
   </div>
@@ -415,6 +430,30 @@ footer b{color:#fff}
   </div>
 </section>
 
+<!-- 9-2. blog -->
+<section class="soft" id="column">
+  <div class="wrap">
+    <p class="label">Column</p>
+    <h2 class="big">재보고 쓴 글만 올립니다</h2>
+    <p class="desc">매장에서 직접 측정하고 작업한 기록을 칼럼으로 정리했습니다.</p>
+    <div class="bcards">
+      <a class="bcard" href="blog/driver-length-caution/">
+        <div class="th"><img src="blog/img/224418550878/thumb.jpg" alt="드라이버 길이 칼럼" loading="lazy"></div>
+        <div class="tx"><small>골프 피팅 칼럼</small><b>샤프트보다 길이를 먼저 보는 이유</b><span>46인치가 부담스러웠던 고객의 44.5인치 시타</span></div>
+      </a>
+      <a class="bcard" href="blog/iron-shaft-40/">
+        <div class="th"><img src="blog/img/224399571591/thumb.jpg" alt="아이언 샤프트 시타 사례" loading="lazy"></div>
+        <div class="tx"><small>샤프트·시타</small><b>아이언 샤프트 40종 시타 사례</b><span>950R에서 스틸파이버 i70을 고른 과정</span></div>
+      </a>
+      <a class="bcard" href="blog/jumbomax-grip/">
+        <div class="th"><img src="blog/img/224396039419/thumb.jpg" alt="점보맥스 그립" loading="lazy"></div>
+        <div class="tx"><small>그립 교체</small><b>점보맥스 그립 장점과 단점</b><span>손목 개입이 줄어드는 이유와 부작용</span></div>
+      </a>
+    </div>
+    <a class="morebtn" href="blog/">칼럼·블로그 전체 보기 →</a>
+  </div>
+</section>
+
 <!-- 9. cases -->
 <section id="cases">
   <div class="wrap">
@@ -494,7 +533,8 @@ footer b{color:#fff}
 <footer>
   <div class="wrap">
     <p><b>시몬골프피팅</b> · 대표 이심온 · 충북 청주시 흥덕구 백봉로 214 2층 · 010-7173-4723</p>
-    <p>최종 업데이트: 2026년 11월 10일</p>
+    <p><a href="blog/" style="color:#cfe6ff">칼럼·블로그</a> · <a href="https://blog.naver.com/siganbuza" rel="noopener" style="color:#cfe6ff">네이버 블로그</a></p>
+    <p>최종 업데이트: 2026년 11월 29일</p>
   </div>
 </footer>
 
