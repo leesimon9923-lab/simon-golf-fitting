@@ -4,7 +4,7 @@
     <title>시몬골프피팅 칼럼·블로그</title>
     <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/</link>
     <atom:link href="https://leesimon9923-lab.github.io/simon-golf-fitting/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>청주 시몬골프피팅이 매장에서 직접 측정하고 작업한 기록. 샤프트·로프트·그립·길이·암락퍼터·클럽 수리 48편.</description>
+    <description>청주 시몬골프피팅이 매장에서 직접 측정하고 작업한 기록. 샤프트·로프트·그립·길이·암락퍼터·클럽 수리 칼럼 48편과 청주·세종·천안 방문 안내, 시술 가이드, 영상 모음.</description>
     <language>ko-KR</language>
     <copyright>시몬골프피팅</copyright>
     <lastBuildDate>Mon, 30 Nov 2026 09:00:00 +0900</lastBuildDate>
@@ -14,6 +14,38 @@
       <link>https://leesimon9923-lab.github.io/simon-golf-fitting/</link>
     </image>
     <item>
+      <title>청주 골프피팅 안내 · 가격·오시는 길·예약 한 페이지 정리</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/cheongju-fitting/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/cheongju-fitting/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:10:00 +0900</pubDate>
+      <description>청주 흥덕구 백봉로 214 2층 시몬골프피팅. GC쿼드 시타 3만 원(구매 시 차감), 아이언 리샤프팅 9만 7천 원 기준, 슬리브 3만 원, 클럽 점검 5,000원. 청주시청 15분·율량동 18분·오창 24분, 주차와 예약 방법까지.</description>
+      <category>지역 안내</category>
+    </item>
+    <item>
+      <title>세종·천안·진천에서 청주 골프피팅 오시는 길</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/sejong-cheonan-fitting/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/sejong-cheonan-fitting/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:05:00 +0900</pubDate>
+      <description>세종시청 32.9km·약 46분, 천안시청 53.7km·약 58분, 진천군청 28.5km·약 40분, 오송역 14.9km·약 30분(2026-11-30 조회). 대중교통 소요와 택배로 맡기는 방법, 오기 전 준비물을 정리했습니다.</description>
+      <category>지역 안내</category>
+    </item>
+    <item>
+      <title>청주 골프피팅 시술 가이드 · 리샤프팅·그립·암락퍼터·스윙웨이트</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/services/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/services/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 +0900</pubDate>
+      <description>측정 시타부터 리샤프팅, 그립 교체, 암락퍼터 제작, 스윙웨이트 조정, 슬리브 교체, 수리, 클럽 점검까지 작업 기준과 가격, 걸리는 시간을 시술별로 정리했습니다.</description>
+      <category>시술 가이드</category>
+    </item>
+    <item>
+      <title>영상으로 보는 시몬골프피팅 · 많이 본 14편과 관련 칼럼</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/videos/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/videos/</guid>
+      <pubDate>Mon, 30 Nov 2026 08:55:00 +0900</pubDate>
+      <description>유튜브 124편·누적 조회 241만 회 중 많이 본 14편을 조회수 순으로 모았습니다. 9도 vs 10.5도, 벤투스, 점보맥스 그립, 암락퍼터, 스윙웨이트. 영상마다 관련 칼럼으로 이어집니다.</description>
+      <category>영상</category>
+    </item>
+<item>
       <title>암락퍼터로 바꿀 때 정하는 세 가지: 길이·로프트·라이각</title>
       <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/armlock-fitting-guide/</link>
       <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/blog/armlock-fitting-guide/</guid>

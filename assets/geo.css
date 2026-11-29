@@ -1,0 +1,138 @@
+/* 시몬골프피팅 지역·시술·영상 허브 공통 스타일 (blog/blog.css 뒤에 로드) */
+
+/* 상단 이동 경로 */
+.crumb{font-size:14px;color:var(--muted);padding:18px 0 0}
+.crumb a:hover{color:var(--blue)}
+.crumb span{margin:0 6px;color:#c2c9d1}
+
+/* 상단 모바일 메뉴 버튼 */
+.mnavbtn{display:none;width:44px;height:44px;border:1px solid var(--line);background:#fff;border-radius:12px;align-items:center;justify-content:center;gap:4px;flex-direction:column;cursor:pointer}
+.mnavbtn i{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px}
+#mnav{display:none}
+
+/* 섹션 */
+.sec{padding:56px 0;border-top:1px solid var(--line)}
+.sec:first-of-type{border-top:0}
+.sec > h2{font-size:clamp(23px,3vw,30px);color:var(--ink);letter-spacing:-.8px;font-weight:800;line-height:1.4}
+.sec > .desc{color:var(--muted);font-size:16px;margin-top:10px;max-width:760px}
+.sub{font-size:19px;color:var(--ink);letter-spacing:-.4px;margin-top:34px;font-weight:800}
+.sub:first-of-type{margin-top:26px}
+
+/* 상단 요약 카드 */
+.qf{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:26px}
+.qf div{border:1px solid var(--line);border-radius:16px;padding:18px 16px;background:#fff}
+.qf small{display:block;color:var(--muted);font-size:13px;font-weight:700;letter-spacing:.2px}
+.qf b{display:block;margin-top:5px;font-size:16px;color:var(--ink);line-height:1.45;font-weight:800}
+.qf b em{font-style:normal;font-weight:700;color:#5b6875;font-size:14px}
+.qs{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:#eaf7ee;color:#0f6b3a;border-radius:999px;padding:8px 15px;font-weight:800;font-size:14.5px;border:1px solid #cfead9}
+.qs.off{background:#f4f5f7;color:#4d5763;border-color:#e2e6ea}
+.qs::before{content:"";width:8px;height:8px;border-radius:50%;background:#20a15c;flex:none}
+.qs.off::before{background:#98a3ae}
+.qs.shut::before{background:#d9534f}
+
+/* 지도·전화 버튼 */
+.maps{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.maps a{border:1px solid var(--line);border-radius:999px;padding:11px 17px;font-weight:800;font-size:14.5px;color:var(--ink);background:#fff;line-height:1.3}
+.maps a:hover{border-color:var(--blue);color:var(--blue);text-decoration:none}
+.maps a.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+
+/* 표 */
+.tblwrap{overflow-x:auto;margin-top:20px}
+table.dt{width:100%;min-width:520px;border-collapse:collapse;font-size:15.5px;line-height:1.65}
+table.dt th,table.dt td{border-bottom:1px solid var(--line);padding:12px 10px;text-align:left;vertical-align:top}
+table.dt thead th{background:var(--soft);color:var(--ink);font-weight:800;white-space:nowrap}
+table.dt tbody th{color:var(--ink);font-weight:800;white-space:nowrap;width:24%}
+table.dt b{color:var(--ink)}
+table.dt .num{white-space:nowrap;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--muted);margin-top:12px;line-height:1.65}
+
+/* Q&A */
+.qa{border-top:1px solid var(--line);margin-top:8px}
+.qa h3{font-size:18px;color:var(--ink);line-height:1.55;margin:26px 0 8px;letter-spacing:-.3px}
+.qa h3::before{content:"Q. ";color:var(--blue);font-weight:800}
+.qa p{font-size:16.5px;color:#3d4450;margin-top:8px}
+.qa p b{color:var(--ink)}
+.qa ul{margin:8px 0 0 18px}
+.qa li{font-size:16.5px;margin-top:4px}
+.qa .ql{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.qa .ql a{font-size:14px;font-weight:700;background:var(--soft);border-radius:8px;padding:6px 10px;color:var(--blue-d)}
+.ql a:hover{text-decoration:none;background:#eaf4ff}
+
+/* 시술 카드 */
+.svcgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.svc{border:1px solid var(--line);border-radius:18px;padding:24px;background:#fff;display:flex;flex-direction:column;gap:8px}
+.svc h3{font-size:19px;color:var(--ink);letter-spacing:-.4px;font-weight:800}
+.svc p{font-size:15.5px;color:#4a5561;line-height:1.7}
+.svc .p{font-size:14.5px;font-weight:800;color:var(--blue-d);background:#eef6ff;border-radius:8px;padding:6px 10px;align-self:flex-start}
+.svc .lnk{margin-top:auto;font-size:14.5px;font-weight:800;color:var(--blue-d)}
+.svc .lnk:hover{text-decoration:underline;text-underline-offset:3px}
+
+/* 단계 목록 */
+.steps{display:grid;gap:10px;margin-top:20px;counter-reset:st}
+.steps li{list-style:none;border-left:3px solid var(--blue);padding:2px 0 2px 16px;font-size:16px;line-height:1.7;color:#3d4450}
+.steps li b{display:inline-block;min-width:96px;color:var(--ink)}
+
+/* 영상 카드 */
+.vgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:26px}
+.vcard{display:flex;flex-direction:column;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:box-shadow .2s,transform .2s}
+.vcard:hover{box-shadow:0 10px 26px rgba(20,40,70,.10);transform:translateY(-2px)}
+.vthumb{position:relative;aspect-ratio:16/9;background:#0e1a24;overflow:hidden}
+.vthumb img{width:100%;height:100%;object-fit:cover}
+.vthumb .pl{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.72);color:#fff;font-size:12.5px;font-weight:800;padding:3px 8px;border-radius:6px}
+.vthumb .cat{position:absolute;left:10px;top:10px;background:rgba(42,140,240,.94);color:#fff;font-size:12px;font-weight:800;padding:3px 8px;border-radius:6px}
+.vin{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vin b{font-size:15.5px;color:var(--ink);line-height:1.45;font-weight:800;letter-spacing:-.2px}
+.vin span{font-size:13px;color:#8792a0}
+.vin em{font-style:normal;font-size:13px;color:var(--blue-d);font-weight:700;margin-top:auto;padding-top:6px}
+
+/* 목록형 링크 */
+.recent{display:grid;gap:0;margin-top:18px;border-top:1px solid var(--line)}
+.recent a{display:flex;gap:14px;align-items:baseline;padding:14px 2px;border-bottom:1px solid var(--line);font-size:15.5px;color:var(--ink)}
+.recent a:hover{text-decoration:none;color:var(--blue-d)}
+.recent a time{flex:none;font-size:13px;color:#8792a0;font-variant-numeric:tabular-nums;width:82px}
+.recent a b{font-weight:700}
+
+/* 수치 카드 */
+.kfig{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:24px}
+.kfig div{border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff;text-align:center}
+.kfig b{display:block;font-size:26px;color:var(--blue);font-weight:800;letter-spacing:-.8px;line-height:1.2}
+.kfig span{display:block;margin-top:6px;font-size:13.5px;color:#666}
+
+/* 인용 안내 */
+.citebox{background:var(--soft);border-radius:16px;padding:24px;margin-top:20px;font-size:15.5px;color:#3d4450}
+.citebox b{color:var(--ink)}
+.citebox code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:13.5px;background:#fff;border:1px solid var(--line);border-radius:6px;padding:2px 6px;word-break:break-all}
+
+/* 하단 고정 바 */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.97);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(20,40,70,.07)}
+.bar a{flex:1;text-align:center;font-weight:800;padding:14px 6px;border-radius:12px;font-size:14.5px;border:1px solid var(--line);color:var(--ink);line-height:1.2}
+.bar a.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+
+@media (max-width:900px){
+  .mnavbtn{display:flex}
+  #mnav{display:block;position:fixed;left:0;right:0;top:68px;z-index:19;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(20,40,70,.10);padding:6px 16px 14px}
+  #mnav[hidden]{display:none}
+  #mnav a{display:block;padding:12px 4px;font-size:16px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--soft)}
+  #mnav a:last-child{border-bottom:0}
+  .qf{grid-template-columns:1fr 1fr}
+  .svcgrid{grid-template-columns:1fr}
+  .vgrid{grid-template-columns:1fr 1fr}
+  .kfig{grid-template-columns:1fr 1fr}
+  .bar{display:flex}
+  footer{padding-bottom:104px}
+}
+@media (max-width:640px){
+  .sec{padding:38px 0}
+  .qf{grid-template-columns:1fr 1fr;gap:10px}
+  .qf div{padding:14px 13px}
+  .qf b{font-size:15px}
+  .vgrid{grid-template-columns:1fr}
+  .svc{padding:20px}
+  .maps a{flex:1 1 auto;text-align:center;padding:12px 14px}
+  .kfig{grid-template-columns:1fr 1fr;gap:10px}
+  .kfig b{font-size:22px}
+  .recent a{flex-direction:column;gap:2px}
+  .recent a time{width:auto}
+  table.dt{font-size:14.5px}
+  .citebox{padding:18px}
+}

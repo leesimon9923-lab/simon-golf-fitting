@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="google-site-verification" content="EgnM5jYpPxkYvvzq5iLEaSVPUMwzt78AR5XPaNR5omQ" />
 <meta name="naver-site-verification" content="a4d65eb3b4250e0d9f045cb6f00b74fb544bd342" />
 <title>시몬골프피팅 | 청주 골프피팅 전문점 (GC쿼드 측정·샤프트·그립·퍼터)</title>
@@ -39,7 +40,15 @@
     "addressRegion": "충청북도",
     "addressCountry": "KR"
   },
-  "areaServed": ["청주시", "세종시", "충청북도"],
+  "geo": {"@type": "GeoCoordinates", "latitude": 36.6492, "longitude": 127.4593},
+  "hasMap": "https://map.naver.com/p/entry/place/2074080138",
+  "areaServed": [
+    {"@type": "City", "name": "청주시", "containedInPlace": {"@type": "AdministrativeArea", "name": "충청북도"}},
+    {"@type": "City", "name": "세종특별자치시"},
+    {"@type": "City", "name": "천안시", "containedInPlace": {"@type": "AdministrativeArea", "name": "충청남도"}},
+    {"@type": "City", "name": "진천군", "containedInPlace": {"@type": "AdministrativeArea", "name": "충청북도"}},
+    {"@type": "AdministrativeArea", "name": "충청북도"}
+  ],
   "openingHoursSpecification": [{
     "@type": "OpeningHoursSpecification",
     "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],
@@ -85,6 +94,62 @@
       {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "골프채 수리"}}
     ]
   }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#website",
+      "url": "https://leesimon9923-lab.github.io/simon-golf-fitting/",
+      "name": "시몬골프피팅",
+      "inLanguage": "ko-KR",
+      "publisher": {"@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#store"}
+    },
+    {
+      "@type": "Service",
+      "name": "청주 골프피팅(GC쿼드 측정 시타)",
+      "serviceType": "골프 클럽 피팅",
+      "provider": {"@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#store"},
+      "areaServed": ["청주시", "세종특별자치시", "천안시", "진천군"],
+      "url": "https://leesimon9923-lab.github.io/simon-golf-fitting/cheongju-fitting/",
+      "offers": {"@type": "Offer", "price": "30000", "priceCurrency": "KRW", "description": "구매·작업 시 시타비 차감"}
+    },
+    {
+      "@type": "Service",
+      "name": "아이언·드라이버 리샤프팅",
+      "serviceType": "샤프트 교체",
+      "provider": {"@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#store"},
+      "areaServed": ["청주시", "세종특별자치시", "천안시", "진천군"],
+      "url": "https://leesimon9923-lab.github.io/simon-golf-fitting/services/#reshft"
+    },
+    {
+      "@type": "Service",
+      "name": "그립 교체·점보맥스 그립 시타",
+      "serviceType": "그립 교체",
+      "provider": {"@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#store"},
+      "areaServed": ["청주시", "세종특별자치시", "천안시", "진천군"],
+      "url": "https://leesimon9923-lab.github.io/simon-golf-fitting/services/#grip"
+    },
+    {
+      "@type": "Service",
+      "name": "암락퍼터 제작·개조",
+      "serviceType": "퍼터 제작",
+      "provider": {"@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#store"},
+      "areaServed": ["청주시", "세종특별자치시", "천안시", "진천군"],
+      "url": "https://leesimon9923-lab.github.io/simon-golf-fitting/services/#armlock"
+    },
+    {
+      "@type": "Service",
+      "name": "클럽 점검·스윙웨이트 조정",
+      "serviceType": "클럽 점검",
+      "provider": {"@id": "https://leesimon9923-lab.github.io/simon-golf-fitting/#store"},
+      "areaServed": ["청주시", "세종특별자치시", "천안시", "진천군"],
+      "url": "https://leesimon9923-lab.github.io/simon-golf-fitting/services/#check"
+    }
+  ]
 }
 </script>
 <script type="application/ld+json">
@@ -383,7 +448,7 @@ details p{padding:0 4px 26px 34px;color:#555;font-size:17px}
 footer{background:var(--dark);color:#8fa1b1;font-size:14px;padding:44px 0 110px}
 footer b{color:#fff}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:none;gap:8px;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
-.bar a{flex:1;text-align:center;font-weight:800;padding:15px;border-radius:12px;font-size:16px}
+.bar a{flex:1;text-align:center;font-weight:800;padding:13px 6px;border-radius:12px;font-size:15.5px;line-height:1.2}
 
 @media (max-width:900px){
   nav{display:none}
@@ -431,6 +496,54 @@ footer b{color:#fff}
 .tbtns a:hover{border-color:var(--blue);color:var(--blue)}
 @media (max-width:900px){.ytgrid{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}}
 @media (max-width:640px){.ytgrid{grid-template-columns:1fr}}
+
+/* 2026-11-30 3차 고도화: 3초 정보 · 모바일 메뉴 · 찾기 */
+nav{gap:21px;font-size:14.5px}
+.mnavbtn{display:none;width:44px;height:44px;border:1px solid rgba(255,255,255,.45);background:transparent;border-radius:12px;align-items:center;justify-content:center;gap:4px;flex-direction:column;cursor:pointer}
+.mnavbtn i{display:block;width:18px;height:2px;background:#fff;border-radius:2px}
+header.top.solid .mnavbtn{background:#fff;border-color:var(--line)}
+header.top.solid .mnavbtn i{background:var(--ink)}
+#mnav{display:none}
+.quick{padding:92px 0 0}
+.qgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:44px}
+.qtile{border:1px solid var(--line);border-radius:18px;padding:24px 20px;background:#fff;box-shadow:0 2px 0 var(--line)}
+.qtile small{display:block;color:var(--blue);font-weight:800;font-size:13px;letter-spacing:.4px}
+.qtile b{display:block;margin-top:8px;font-size:18px;color:var(--ink);line-height:1.45;letter-spacing:-.4px}
+.qtile b em{font-style:normal;display:block;font-size:14.5px;color:#67717c;font-weight:600;margin-top:5px;line-height:1.5}
+.qs{display:inline-flex;align-items:center;gap:9px;margin-top:24px;background:#eaf7ee;color:#0f6b3a;border:1px solid #cfead9;border-radius:999px;padding:9px 16px;font-weight:800;font-size:15px}
+.qs::before{content:"";width:8px;height:8px;border-radius:50%;background:#20a15c;flex:none}
+.qs.off{background:#f4f5f7;color:#4d5763;border-color:#e2e6ea}
+.qs.off::before{background:#98a3ae}
+.qbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.qbtns a{border:1.5px solid var(--line);border-radius:999px;padding:13px 22px;font-weight:800;font-size:16px;color:var(--ink)}
+.qbtns a:hover{border-color:var(--blue);color:var(--blue)}
+.qbtns a.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.fgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:56px}
+.fcard{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px;transition:border-color .2s,transform .2s}
+.fcard:hover{border-color:var(--blue);transform:translateY(-2px)}
+.fcard small{color:var(--blue);font-weight:800;font-size:13px;letter-spacing:.4px}
+.fcard b{display:block;margin-top:8px;font-size:21px;color:var(--ink);letter-spacing:-.5px;line-height:1.45}
+.fcard p{margin-top:8px;color:#5b6672;font-size:15.5px;line-height:1.65}
+.fcard span{display:inline-block;margin-top:14px;color:var(--blue-d);font-weight:800;font-size:15px}
+@media (max-width:900px){
+  .mnavbtn{display:flex}
+  #mnav{display:block;position:fixed;left:0;right:0;top:68px;z-index:19;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 14px 26px rgba(20,40,70,.10);padding:6px 16px 14px}
+  #mnav[hidden]{display:none}
+  #mnav a{display:block;padding:13px 4px;font-size:16px;font-weight:700;color:var(--ink);border-bottom:1px solid var(--soft)}
+  #mnav a:last-child{border-bottom:0}
+  .qgrid{grid-template-columns:1fr 1fr;gap:12px}
+  .fgrid{grid-template-columns:1fr}
+  .bar{display:flex}
+  footer{padding-bottom:96px}
+}
+@media (max-width:640px){
+  .quick{padding:66px 0 0}
+  .qtile{padding:18px 16px}
+  .qtile b{font-size:16.5px}
+  .qbtns a{flex:1 1 auto;text-align:center;padding:13px 16px;font-size:15px}
+  .fcard{padding:24px}
+  .fcard b{font-size:19px}
+}
 </style>
 </head>
 <body>
@@ -441,14 +554,29 @@ footer b{color:#fff}
     <nav>
       <a href="#why">여긴 뭐야?</a>
       <a href="#process">피팅 과정</a>
+      <a href="services/">시술 가이드</a>
+      <a href="cheongju-fitting/">지역·방문</a>
+      <a href="videos/">영상</a>
+      <a href="faq/">FAQ</a>
+      <a href="blog/">칼럼</a>
       <a href="#price">가격</a>
-      <a href="#faq">자주 묻는 질문</a>
-      <a href="blog/">칼럼·블로그</a>
-      <a href="faq/">청주 피팅 FAQ</a>
       <a href="#location">오시는 길</a>
     </nav>
+    <button class="mnavbtn" id="mbtn" type="button" aria-expanded="false" aria-controls="mnav" aria-label="메뉴 열기"><i></i><i></i><i></i></button>
   </div>
 </header>
+<div id="mnav" hidden>
+  <a href="#why">여긴 뭐야?</a>
+  <a href="#process">피팅 과정</a>
+  <a href="#price">가격</a>
+  <a href="services/">시술 가이드</a>
+  <a href="cheongju-fitting/">청주 골프피팅 · 오시는 길</a>
+  <a href="sejong-cheonan-fitting/">세종·천안·진천에서</a>
+  <a href="videos/">영상 모음</a>
+  <a href="faq/">청주 피팅 FAQ</a>
+  <a href="blog/">칼럼·블로그</a>
+  <a href="#location">오시는 길</a>
+</div>
 
 <main>
 
@@ -462,6 +590,28 @@ footer b{color:#fff}
   </div>
   <div class="scroll">SCROLL</div>
 </div>
+
+<!-- 1-2. 3초 정보 -->
+<section class="quick" id="quick">
+  <div class="wrap">
+    <p class="label">한눈에</p>
+    <h2 class="big">어디에 있고, 언제 열고,<br>뭘 잘하는 곳인지</h2>
+    <div class="qgrid">
+      <div class="qtile"><small>주소</small><b>충북 청주시 흥덕구 백봉로 214 2층<em>지번 봉명동 1984 · 충대 사거리에서 흥덕경찰서 방면</em></b></div>
+      <div class="qtile"><small>영업시간</small><b>월~토 10:30~19:30<em>일요일 휴무 · 예약하면 가능</em></b></div>
+      <div class="qtile"><small>주차</small><b>매장 뒤편 전용주차장<em>매장 앞은 11~14시·18시 이후만</em></b></div>
+      <div class="qtile"><small>주력</small><b>리샤프팅·그립·암락퍼터<em>GC쿼드 시타 3만 원(구매 시 차감)</em></b></div>
+    </div>
+    <p class="qs" id="openstate">영업시간 확인 중</p>
+    <div class="qbtns">
+      <a class="primary" href="tel:01071734723">전화 010-7173-4723</a>
+      <a href="https://map.naver.com/p/entry/place/2074080138" rel="noopener">네이버 지도</a>
+      <a href="https://map.kakao.com/?q=%EC%8B%9C%EB%AA%AC%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85" rel="noopener">카카오맵</a>
+      <a href="https://m.place.naver.com/place/2074080138/home" rel="noopener">네이버 예약</a>
+    </div>
+    <p class="note">점보맥스 그립 시타는 무료 · 예약은 전화·네이버·당근 채팅으로 받습니다</p>
+  </div>
+</section>
 
 <!-- 2. stats -->
 <div class="stats">
@@ -625,6 +775,21 @@ footer b{color:#fff}
   </div>
 </section>
 
+<!-- 9-3b. find -->
+<section class="soft" id="find">
+  <div class="wrap">
+    <p class="label">Find</p>
+    <h2 class="big">시술·지역·영상으로 바로 찾기</h2>
+    <p class="desc">궁금한 것부터 골라 보세요. AI 검색과 구글에 인용되도록 숫자와 기준을 함께 적어 두었습니다.</p>
+    <div class="fgrid">
+      <a class="fcard" href="services/"><small>시술 가이드</small><b>리샤프팅·그립·암락퍼터, 얼마고 얼마나 걸리나</b><p>측정 시타부터 슬리브 교체·수리·클럽 점검까지 작업 기준과 가격.</p><span>보기 →</span></a>
+      <a class="fcard" href="cheongju-fitting/"><small>청주</small><b>청주 골프피팅, 어디서 받고 어떻게 오나</b><p>청주시청 15분, 율량동 18분, 오창 24분. 주차와 예약 방법까지.</p><span>보기 →</span></a>
+      <a class="fcard" href="sejong-cheonan-fitting/"><small>세종·천안·진천</small><b>차로 40~60분, 오시는 길과 준비물</b><p>세종 46분, 천안 58분, 진천 40분. 대중교통과 택배로 맡기는 방법.</p><span>보기 →</span></a>
+      <a class="fcard" href="videos/"><small>영상</small><b>많이 본 영상 14편과 관련 칼럼</b><p>9도 vs 10.5도, 벤투스, 점보맥스, 암락퍼터, 스윙웨이트.</p><span>보기 →</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- 9-4. trust -->
 <section class="soft" id="trust">
   <div class="wrap">
@@ -735,14 +900,15 @@ footer b{color:#fff}
 <footer>
   <div class="wrap">
     <p><b>시몬골프피팅</b> · 대표 이심온 · 충북 청주시 흥덕구 백봉로 214 2층 · 010-7173-4723</p>
-    <p><a href="faq/" style="color:#cfe6ff">청주 피팅 FAQ</a> · <a href="blog/" style="color:#cfe6ff">칼럼·블로그</a> · <a href="https://www.youtube.com/@%EC%8B%9C%EB%AA%AC%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85" rel="noopener" style="color:#cfe6ff">유튜브</a> · <a href="https://blog.naver.com/siganbuza" rel="noopener" style="color:#cfe6ff">네이버 블로그</a></p>
+    <p><a href="cheongju-fitting/" style="color:#cfe6ff">청주 골프피팅</a> · <a href="sejong-cheonan-fitting/" style="color:#cfe6ff">세종·천안·진천</a> · <a href="services/" style="color:#cfe6ff">시술 가이드</a> · <a href="videos/" style="color:#cfe6ff">영상 모음</a> · <a href="faq/" style="color:#cfe6ff">청주 피팅 FAQ</a> · <a href="blog/" style="color:#cfe6ff">칼럼·블로그</a> · <a href="https://www.youtube.com/@%EC%8B%9C%EB%AA%AC%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85" rel="noopener" style="color:#cfe6ff">유튜브</a> · <a href="https://blog.naver.com/siganbuza" rel="noopener" style="color:#cfe6ff">네이버 블로그</a></p>
     <p>최종 업데이트: 2026년 11월 29일 · 수치 확인 기준 2026-11-29</p>
   </div>
 </footer>
 
 <div class="bar">
-  <a style="background:var(--blue);color:#fff" href="tel:01071734723">전화 문의</a>
-  <a style="border:1.5px solid var(--line);color:var(--ink)" href="#location">오시는 길</a>
+  <a class="primary" style="background:var(--blue);color:#fff;border-color:var(--blue)" href="tel:01071734723">전화 상담</a>
+  <a style="color:var(--ink)" href="https://www.daangn.com/kr/local-profile/%EC%8B%9C%EB%AA%AC-%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%83%B5-%EA%B7%B8%EB%A6%BD%EA%B5%90%ED%99%98-%EB%A6%AC%EC%83%A4%ED%94%84%ED%8C%85-n9ewkmmdqy81/" rel="noopener">당근 문의</a>
+  <a style="color:var(--ink)" href="https://map.naver.com/p/entry/place/2074080138" rel="noopener">길찾기</a>
 </div>
 
 <script>
@@ -750,6 +916,29 @@ footer b{color:#fff}
   var h=document.getElementById('top');
   function f(){ if(window.scrollY>window.innerHeight*0.8){h.classList.add('solid')}else{h.classList.remove('solid')} }
   window.addEventListener('scroll',f,{passive:true}); f();
+  var b=document.getElementById('mbtn'), m=document.getElementById('mnav');
+  if(b&&m){
+    b.addEventListener('click',function(){
+      var open=m.hasAttribute('hidden');
+      if(open){m.removeAttribute('hidden');}else{m.setAttribute('hidden','');}
+      b.setAttribute('aria-expanded',open?'true':'false');
+    });
+    m.addEventListener('click',function(e){
+      if(e.target.tagName==='A'){m.setAttribute('hidden','');b.setAttribute('aria-expanded','false');}
+    });
+  }
+  var el=document.getElementById('openstate');
+  if(el){
+    var now=new Date();
+    var kst=new Date(now.getTime()+now.getTimezoneOffset()*60000+9*3600000);
+    var d=kst.getDay(), t=kst.getHours()*60+kst.getMinutes();
+    var txt;
+    if(d===0){ txt='오늘은 일요일 휴무 · 예약하면 가능'; el.className='qs off'; }
+    else if(t<630){ txt='10:30에 문 엽니다 · 오늘 19:30까지'; }
+    else if(t<1170){ txt='지금 영업 중 · 19:30까지'; }
+    else { txt='오늘 영업 종료 · 내일 10:30 오픈'; el.className='qs off'; }
+    el.textContent=txt;
+  }
 })();
 </script>
 </body>

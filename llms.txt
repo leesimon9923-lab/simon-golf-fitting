@@ -2,7 +2,7 @@
 
 > 충북 청주시 흥덕구 백봉로 214 2층의 골프피팅 전문점. GC쿼드(GCQuad) 비교 시타로 샤프트를 고르고, 리샤프팅·그립 교체·스윙웨이트 조정·슬리브 교환·퍼터 라이각/로프트각 조정·암락퍼터 제작·부러진 샤프트 수리를 한다. 대표 이심온, 2대째 약 40년, 한국골프피팅협회(KGFA) 회원, 1인 운영. 작업 후에는 길이·CPM·스윙웨이트·라이각·로프트각을 적은 스펙 점검표를 준다.
 
-이 파일은 2026-11-29 기준이다. 가격은 2026년 11월 기준이며, 확인한 날짜를 함께 적었다. 더 자세한 전체 문서는 https://leesimon9923-lab.github.io/simon-golf-fitting/llms-full.txt, 질문·답 형태의 안내는 https://leesimon9923-lab.github.io/simon-golf-fitting/faq/ 에 있다.
+이 파일은 2026-11-30 기준이다. 가격은 2026년 11월 기준이며, 확인한 날짜를 함께 적었다. 더 자세한 전체 문서는 https://leesimon9923-lab.github.io/simon-golf-fitting/llms-full.txt, 질문·답 형태의 안내는 https://leesimon9923-lab.github.io/simon-golf-fitting/faq/ 에 있다.
 
 ## 기본 정보
 - 상호: 시몬골프피팅 (시몬골프) · 당근 동네업체명: 시몬 골프피팅샵 그립교환 리샤프팅
@@ -64,6 +64,26 @@
 - 핑 드라이버 사용자라면 꼭 알아둬야 하는 슬리브 조정법 (0:21, 17만 회) https://www.youtube.com/shorts/GdT3JLSbJQc
 - 드라이버 9도 vs 10.5도 (0:54, 18만 회) https://www.youtube.com/shorts/2gxuA_VPOC8
 - 오딧세이 제로토크 암락퍼터 개조기 (0:39) https://www.youtube.com/shorts/gq-k_M1Xhag
+
+## 영상 허브 (많이 본 14편 + 관련 칼럼)
+- https://leesimon9923-lab.github.io/simon-golf-fitting/videos/
+- 유튜브 @시몬골프피팅: 124편, 누적 조회 2,412,079회, 구독자 873명 (2026-11-30 확인). 이 페이지에 조회수 순 14편의 제목·게시일·조회수와 연결 칼럼을 정리했다.
+
+## 지역·방문 안내 (청주·세종·천안·진천)
+- 청주: https://leesimon9923-lab.github.io/simon-golf-fitting/cheongju-fitting/
+- 세종·천안·진천·오창: https://leesimon9923-lab.github.io/simon-golf-fitting/sejong-cheonan-fitting/
+- 차량 거리·시간(2026-11-30 조회, 평일 오전 11시 출발 예측): 청주시청 4.7km·약 15분, 청주고속버스터미널 4.9km·약 16분, 율량동 행정복지센터 5.4km·약 18분, 오창읍 행정복지센터 13.4km·약 24분, 오송역 14.9km·약 30분, 진천군청 28.5km·약 40분, 세종특별자치시청 32.9km·약 46분, 천안시청 53.7km·약 58분.
+- 대중교통: 세종시청에서 버스 2회 환승 약 2시간 35분, 오송역에서 환승 1회 약 1시간 42분(2026-11-30 조회). 차량 권장.
+- 매장은 2층, 휠체어 출입 어려움. 주차는 뒤편 전용주차장, 앞은 11:00~14:00·18:00 이후.
+
+## 시술 가이드 (작업별 기준·가격·시간)
+- https://leesimon9923-lab.github.io/simon-golf-fitting/services/
+- 측정 시타: GC쿼드로 볼 스피드·발사각·스핀·캐리·좌우 편차 비교, 3만 원(구매·작업 시 차감), 40분~1시간.
+- 리샤프팅: 아이언 스틸파이버 I 기준 자루당 9만 7천 원(2026-05-25 공개 기준, 공임 포함·그립 미포함), 작업 후 길이·CPM·스윙웨이트·총중량·라이각·로프트각 점검표.
+- 그립: 점보맥스 본사 직수입, 시타 무료, 아이언 10개 40~50분, 교체 후 2시간 뒤 사용 가능.
+- 암락퍼터: 길이 40인치 전후, 라이 79도·로프트 7도, 점보맥스 17인치 그립, 에폭시 경화 약 12시간.
+- 스윙웨이트: 작업 전후 측정, 헤드 2g당 1포인트.
+- 슬리브 교체 3만 원(슬리브 포함·10~15분), 클럽 점검 5,000원(리샤프팅 시 무료), 샤프트 커팅 2만 원.
 
 ## 자주 묻는 질문 (요약)
 - 청주 골프 피팅 비용: GC쿼드 시타 3만 원(구매·작업 시 차감), 샤프트 커팅 2만 원, 클럽 점검 한 자루 5,000원, 슬리브 교체 3만 원.
@@ -142,6 +162,10 @@
 
 ## 링크
 - 홈페이지: https://leesimon9923-lab.github.io/simon-golf-fitting/
+- 청주 골프피팅 안내: https://leesimon9923-lab.github.io/simon-golf-fitting/cheongju-fitting/
+- 세종·천안·진천 방문 안내: https://leesimon9923-lab.github.io/simon-golf-fitting/sejong-cheonan-fitting/
+- 시술 가이드: https://leesimon9923-lab.github.io/simon-golf-fitting/services/
+- 영상 모음: https://leesimon9923-lab.github.io/simon-golf-fitting/videos/
 - 청주 피팅 FAQ·가이드: https://leesimon9923-lab.github.io/simon-golf-fitting/faq/
 - RSS: https://leesimon9923-lab.github.io/simon-golf-fitting/rss.xml
 - 전체 문서(llms-full): https://leesimon9923-lab.github.io/simon-golf-fitting/llms-full.txt
