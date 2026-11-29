@@ -101,3 +101,7 @@ footer p+p{margin-top:8px}
   .cta .btns{grid-template-columns:1fr}
   .prose{font-size:17px}
 }
+
+/* no-photo card placeholder */
+.pcard .thumb.ph{display:grid;place-items:center;background:linear-gradient(135deg,#eaf4ff 0%,#d7ebff 100%)}
+.pcard .thumb.ph span{color:#7ba6cd;font-weight:800;font-size:15px;letter-spacing:.2px}
