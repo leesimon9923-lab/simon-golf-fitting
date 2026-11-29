@@ -1,4 +1,64 @@
+# 시몬골프피팅 (Simon Golf Fitting) — 충북 청주시 흥덕구 백봉로 214 2층 · 청주 골프피팅
+# 검색엔진과 AI 검색·에이전트 모두에게 사이트 전체와 문서(llms.txt, llms-full.txt, rss.xml) 열람을 허용합니다.
+
 User-agent: *
 Allow: /
 
+# 검색엔진
+User-agent: Googlebot
+Allow: /
+
+User-agent: Googlebot-Image
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+# AI 검색·에이전트
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
 Sitemap: https://leesimon9923-lab.github.io/simon-golf-fitting/sitemap.xml
+# AI용 문서: https://leesimon9923-lab.github.io/simon-golf-fitting/llms.txt · https://leesimon9923-lab.github.io/simon-golf-fitting/llms-full.txt · https://leesimon9923-lab.github.io/simon-golf-fitting/rss.xml

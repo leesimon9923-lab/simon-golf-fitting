@@ -1,50 +1,133 @@
 # 시몬골프피팅 (Simon Golf Fitting)
 
-> 충북 청주시 흥덕구 봉명동(백봉로 214 2층)의 골프피팅 전문점. GC쿼드 런치모니터로 측정하고, 스펙별 시타 샤프트를 직접 쳐본 뒤 맞는 샤프트를 고른다. 리샤프팅, 점보맥스 그립(본사 직수입), 스윙웨이트 조정, 암락퍼터 제작, 골프채 수리. 대표 이심온, 한국골프피팅협회(KGFA) 회원, 1인 운영.
+> 충북 청주시 흥덕구 백봉로 214 2층의 골프피팅 전문점. GC쿼드(GCQuad) 비교 시타로 샤프트를 고르고, 리샤프팅·그립 교체·스윙웨이트 조정·슬리브 교환·퍼터 라이각/로프트각 조정·암락퍼터 제작·부러진 샤프트 수리를 한다. 대표 이심온, 2대째 약 40년, 한국골프피팅협회(KGFA) 회원, 1인 운영. 작업 후에는 길이·CPM·스윙웨이트·라이각·로프트각을 적은 스펙 점검표를 준다.
+
+이 파일은 2026-11-29 기준이다. 가격은 2026년 11월 기준이며, 확인한 날짜를 함께 적었다. 더 자세한 전체 문서는 https://leesimon9923-lab.github.io/simon-golf-fitting/llms-full.txt, 질문·답 형태의 안내는 https://leesimon9923-lab.github.io/simon-golf-fitting/faq/ 에 있다.
 
 ## 기본 정보
-- 주소: 충북 청주시 흥덕구 백봉로 214 2층 (지번 봉명동 1984 2층)
+- 상호: 시몬골프피팅 (시몬골프) · 당근 동네업체명: 시몬 골프피팅샵 그립교환 리샤프팅
+- 대표: 이심온 (1인 운영)
+- 주소: 충북 청주시 흥덕구 백봉로 214 2층 (지번 봉명동 1984 2층) · 같은 건물에 뉴그린 파크골프, 돗가비 불쭈꾸미
 - 전화: 010-7173-4723
 - 영업시간: 월~토 10:30~19:30, 일요일 휴무(예약 시 가능)
-- 주차: 매장 뒤편 전용주차장
-- 결제: 모든 카드
+- 주차: 매장 뒤편 전용주차장. 매장 앞은 11:00~14:00, 18:00 이후 가능
+- 결제: 현금·신용카드·체크카드
+- 매장: 2층, 휠체어 출입 어려움
+- 경력: 아버지의 골프채 도소매·피팅을 이어 2대째 약 40년
+- 소속: 한국골프피팅협회(KGFA) 회원
+- 협업: KLPGA 정세희 프로, 청주 레슨프로 주승관
+- 장비: GC쿼드 런치모니터, CPM 측정기, True Blue MR3 밴딩기, 공압식 그립 스테이션
+- 예약: 전화 010-7173-4723, 네이버 플레이스(2074080138), 당근 채팅
+- 시타 준비물: 장갑, 지금 쓰는 7번 아이언, 사용 중인 드라이버
 
 ## 가격 (2026년 11월 기준)
-- GC쿼드 측정 시타: 3만 원 (구매 시 차감)
+- GC쿼드 측정 시타: 3만 원 (샤프트 구매·작업 시 차감)
 - 샤프트 커팅: 2만 원
-- 클럽 점검(길이·CPM·스윙웨이트·라이·로프트): 한 자루 5,000원
-- 리샤프팅·그립·스윙웨이트·암락퍼터: 모델별 상담
+- 클럽 점검: 한 자루 5,000원 (길이·CPM·스윙웨이트·라이각·로프트각) · 리샤프팅 시 점검·측정 무료
+- 슬리브 교체: 3만 원 (슬리브 값 포함, 추가비용 없음, 10~15분, 교환 후 하루 뒤 사용 권장, 커팅 별도) — 2026-04-06 기준
+- 아이언 리샤프팅: 스틸파이버 I시리즈 자루당 9만 7천 원 (공임 포함, 그립 미포함) — 2026-05-25 기준
+- 그립 교체: 그립 종류별 상담, 10개 기준 40~50분, 교체 후 2시간 뒤 사용
+- 점보맥스 그립 시타: 무료 (그립 교체 여부와 무관, 일반 클럽 GC쿼드 비교 시타 3만 원과 별개)
+- 리샤프팅·스윙웨이트·암락퍼터·골프채 수리: 작업 범위·모델별 상담
 
 ## 교환·A/S
-- 샤프트 강도 교환: 수령 후 14일, 1회, 같은 모델 안에서 강도만, 고객은 택배비만
-- A/S 1년: 팁 파손 무상 교환, 버트·미드 파손 판매가 50%
+- 샤프트 강도 교환: 받은 날부터 14일, 1회, 같은 모델 안에서 강도만, 고객은 택배비만
+- A/S 1년: 팁 파손 무상 교환, 버트·미드 파손은 판매가의 50%
 
-## 칼럼·블로그 (홈페이지)
-- 칼럼 전체: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/
-- 드라이버 길이, 샤프트보다 길이를 먼저 보는 이유: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-length-caution/
-- 아마추어 드라이버 길이, 편견을 고쳐드리겠습니다: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/amateur-driver-length/
-- 9도 드라이버, 아마추어에게 왜 안 맞을까: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft/
-- 드라이버 슬리브 조절 방법(타이틀·캘러웨이·핑): https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-sleeve/
-- 두꺼운 그립의 장점과 단점: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/grip-thickness/
-- 단조(FORGED)와 주조 아이언 차이: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/forged-iron/
-- 미오야마 샤프트 CPM 측정과 시타: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/miyoyama-shaft/
-- 벤투스 TR 시타 후 구매: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/ventus-tr/
-- 아이언 샤프트 40종 시타 사례: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-shaft-40/
-- 정세희 프로 페루가 TSS 5S 제작기: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/peruga-tss-5s/
-- 포틴 3번 유틸 페루가 수리 사례: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/peruga-utility-repair/
-- 아이언 라이각 조정과 다이내믹 라이: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-lie-angle/
-- 골프 엘보에 스틸파이버 H투어: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/steelfiber-elbow/
-- 클럽 점검 서비스(한 자루 5,000원): https://leesimon9923-lab.github.io/simon-golf-fitting/blog/club-check/
-- 점보맥스 그립 장점과 단점: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/jumbomax-grip/
-- 캐비어 싸이클론 그립 교환 후기: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/caviar-cyclone-grip/
-- 골프프라이드 CP 그립 교체: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/golfpride-cp-grip/
-- 스파이더 암락퍼터 개조(연장과 리샤프팅): https://leesimon9923-lab.github.io/simon-golf-fitting/blog/spider-armlock/
-- 오딧세이 투볼텐 암락 개조: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/odyssey-armlock/
-- 퍼터 라이각·로프트 밴딩: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/putter-bending/
-- 드라이버 샤프트 부러짐 연장 수리: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-shaft-repair/
-- 매장 확장 이전 안내: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/store-move/
+## 서비스
+- 리샤프팅: 드라이버·우드·유틸·아이언·웨지 샤프트 교체. 작업 후 로프트각·라이각 밴딩까지 하고 스펙 점검표 제공
+- 슬리브 교체: 드라이버·우드·유틸. 매장에 대부분의 슬리브 구비
+- 그립 교체: 점보맥스(본사 직수입), 이오믹, 캐비어, 골프프라이드, 헤라제우스, 슈퍼스트로크 등
+- 스윙웨이트 조정: 작업 전후 측정
+- 아이언·웨지·퍼터 라이각·로프트각 조정: True Blue MR3 밴딩기, 조정 전후 재측정
+- 암락퍼터 제작·개조: 길이 40인치 전후, 라이 79도·로프트 7도, 점보맥스 17인치 암락 전용 그립. 연장 또는 리샤프팅
+- 골프채 수리: 부러진 샤프트(파손 위치·남은 길이에 따라 가능 여부·비용 안내), 헤드 빠짐, 페럴 교체
+- 택배 작업: 전국 가능 (익산·서울·대구·광주·부산·제주 사례)
+
+## 신뢰 지표 (2026-11-29 확인)
+- 당근 동네업체: 평점 4.9, 후기 49, 단골 357 — https://www.daangn.com/kr/local-profile/%EC%8B%9C%EB%AA%AC-%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%83%B5-%EA%B7%B8%EB%A6%BD%EA%B5%90%ED%99%98-%EB%A6%AC%EC%83%A4%ED%94%84%ED%8C%85-n9ewkmmdqy81/
+- 유튜브 @시몬골프피팅: 동영상 124편, 누적 조회수 2,412,079회, 구독자 873명 — https://www.youtube.com/@%EC%8B%9C%EB%AA%AC%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85
+- 인스타그램 @sm_golffitting: 팔로워 3,278명, 하이라이트 '고객 후기' — https://www.instagram.com/sm_golffitting/
+- 네이버 플레이스: 2074080138 — https://m.place.naver.com/place/2074080138/home
+- 네이버 블로그: https://blog.naver.com/siganbuza
+- 링크 허브: https://litt.ly/simonfitting
+
+## 대표 영상 (유튜브)
+- 디섐보가 점보맥스 그립을 쓰는 이유와 자가 진단법 (6:22) https://www.youtube.com/watch?v=mh39pdOkSJM
+- 드라이버 9도, 10.5도 딱 정해드립니다 (7:41) https://www.youtube.com/watch?v=jQjNUFwtKXQ
+- 볼스피드 65면 무조건 6S? 5S·6S 잘못 고르면 손해 (6:07) https://www.youtube.com/watch?v=kx-EaYPUvTk
+- 테일러메이드·타이틀리스트·캘러웨이·핑 슬리브 조절 총정리 (7:26) https://www.youtube.com/watch?v=TisfOLJJbdg
+- 벤투스 샤프트의 몰락? 일반인 골퍼가 벤투스를 더이상 쓰지 않는 이유 (5:22) https://www.youtube.com/watch?v=Kx15CmMexmQ
+- 프로는 짧게 쓰는데, 왜 우리는 긴 드라이버를 쓸까? (6:01) https://www.youtube.com/watch?v=SKgVHrI6eac
+- 골프 그립 교체 전 필독! 나에게 맞는 골프 그립은 뭘까? (6:19) https://www.youtube.com/watch?v=3m8KlSGVVPA
+- 내 웨지의 스윙웨이트가 가볍다면? (0:36, 32만 회) https://www.youtube.com/shorts/5rGQtMI3P4s
+- 핑 드라이버 사용자라면 꼭 알아둬야 하는 슬리브 조정법 (0:21, 17만 회) https://www.youtube.com/shorts/GdT3JLSbJQc
+- 드라이버 9도 vs 10.5도 (0:54, 18만 회) https://www.youtube.com/shorts/2gxuA_VPOC8
+- 오딧세이 제로토크 암락퍼터 개조기 (0:39) https://www.youtube.com/shorts/gq-k_M1Xhag
+
+## 자주 묻는 질문 (요약)
+- 청주 골프 피팅 비용: GC쿼드 시타 3만 원(구매·작업 시 차감), 샤프트 커팅 2만 원, 클럽 점검 한 자루 5,000원, 슬리브 교체 3만 원.
+- 슬리브 교체: 3만 원(슬리브 포함), 10~15분, 하루 뒤 사용, 커팅 별도.
+- 그립 교체: 10개 40~50분, 2시간 뒤 사용 가능. 점보맥스는 본사 직수입이고 그립 시타는 무료.
+- 암락퍼터: 라이 79도·로프트 7도·40인치·점보맥스 17인치 그립. 그립만 바꾸면 암락이 아니다.
+- 주차: 매장 뒤 전용주차장. 앞은 11:00~14:00, 18:00 이후.
+- 일요일: 휴무이나 예약 시 가능.
+- 택배: 전국 가능, 작업 후 스펙 점검표 동봉.
+- 전체 Q&A: https://leesimon9923-lab.github.io/simon-golf-fitting/faq/
+
+## 칼럼·블로그 (홈페이지) 29편
+- 전체 목록: https://leesimon9923-lab.github.io/simon-golf-fitting/blog/
+
+### 골프 피팅 칼럼 (6편)
+- 청주 드라이버 샤프트 피팅, 스펙이 아니라 길이일 수도 있습니다 — 46인치 기성 드라이버가 부담스러웠던 고객에게 44.5인치를 먼저 쳐보게 한 이유. 길이·로프트·무게를 함께 본 사례. (2026.09.21) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-length-caution/
+- 두꺼운 그립 vs 얇은 그립 장점 단점 정리 1 — 두꺼운 그립이 손목 개입을 줄여 훅을 줄이는 원리와, 대신 생기는 푸시·슬라이스 부작용. (2026.06.07) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/grip-thickness/
+- 청주 아이언 구매 forged 표시 뜻 ? 알아가세요 — FORGED 표시의 뜻과 단조·주조 아이언의 장단점. 라이각 밴딩 가능 여부까지. (2026.05.12) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/forged-iron/
+- 아마추어 드라이버 길이, 편견을 고쳐드리겠습니다 — PGA 평균은 44.5인치, 기성품은 46인치. 톰 위숀 기준과 커팅 시 무게·강도 변화까지 정리한 드라이버 길이 칼럼. (2026.03.11) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/amateur-driver-length/
+- 핑,타이틀리스트,캘러웨이 드라이버 슬리브 조절하는 방법 — 타이틀 슈어핏·캘러웨이 옵티핏·핑 슬리브 조절법을 표로 정리. 슬라이스 보정 세팅까지. (2026.03.05) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-sleeve/
+- 드라이버 로프트와 비거리, 정확도 상관관계 정리 — 볼스피드 75m/s 이하, 티샷 14개 중 3개 이상 잃는다면 9도는 손해. 로프트와 비거리·정확도의 상관관계. (2026.02.17) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft/
+
+### 샤프트·시타 (4편)
+- 청주 미오야마 드라이버 샤프트 입고 시타 가능, 가벼운데 강도까지 놀랍습니다 — 가벼운데 강한 미오야마 샤프트 입고. 4X 250 · 4XX 260 · 4XXX 272 CPM 실측값. (2026.11.09) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/miyoyama-shaft/
+- 청주 벤투스 TR 드라이버 정품 시타 구매 가능한 피팅샵 — 벤투스 TR 블랙·블루·레드·화이트를 직접 쳐보고 고르는 과정과 A/S 기준 안내. (2026.10.06) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/ventus-tr/
+- 청주 프로젝트 X 아이언 샤프트 5.5 6.0 6.5 시타 가능한 피팅샵 — 프로젝트 X 5.5·6.0·6.5 무게와 강도. 맞는 골퍼와 피해야 할 골퍼, 비교 시타 방법. (2026.09.17) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/project-x-iron-shaft/
+- 청주 아이언 피팅 40가지 시타 가능한 골프 피팅샵 — 950R에서 후반에 힘이 빠진다는 60대 골퍼가 40종 중 스틸파이버 i70을 고른 시타 사례. (2026.09.03) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-shaft-40/
+
+### 리샤프팅·맞춤 제작 (7편)
+- 정세희 프로의 페루가 샤프트, 청주 TSS 5S 테일러메이드 택배 제작 — KLPGA 투어 정세희 프로의 페루가 TSS 5S + 테일러메이드 슬리브 + 골프프라이드 360 제작기. (2026.10.12) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/peruga-tss-5s/
+- 청주 페루가 드라이버 샤프트 시타, 3번 유틸리티 아이언 교체 후기 — 단종된 샤프트 때문에 못 쓰던 포틴 3번 유틸을 페루가 65g으로 되살린 작업기. (2026.10.09) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/peruga-utility-repair/
+- 청주 아이언 라이각 조정, 잘 맞았는데 자꾸 한쪽으로 간다면? — 아이언은 맞는데 공이 한쪽으로 갈 때. GC쿼드로 다이내믹 라이를 보고 밴딩하는 과정. (2026.09.15) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-lie-angle/
+- 청주 피팅샵 시몬골프는 이렇게 아이언 샤프트 작업 합니다 — 리샤프팅으로 스펙이 어떻게 바뀌었는지 종이로 확인. 10자루 점검표 작업기. (2026.07.21) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iron-reshaft-checklist/
+- 청주 스틸파이버 골프 엘보 완화 샤프트 피팅 하는 피팅샵 — 무게는 그대로, 진동만 뺐다. 젤로스 750 R에서 스틸파이버 H투어로 7자루 교체한 8시간. (2026.07.14) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/steelfiber-elbow/
+- 청주 천안 아이언 CPM 스윙웨이트 로프트 라이각 점검 측정 하는 피팅샵 — 중고 아이언 스펙이 의심될 때. 길이·CPM·스윙웨이트·라이·로프트를 재는 클럽 점검 서비스. (2026.07.06) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/club-check/
+- 청주 스틸파이버 i95 리샤프팅 작업 후기 가격 — i95 98g로 6자루 리샤프팅. 길이·스윙웨이트·라이·로프트 표와 작업 가격. (2026.05.25) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/steelfiber-i95-reshaft/
+
+### 그립 교체 (6편)
+- 청주 헤라제우스 그립 10개 교환 교체 , 그립감과 가성비를 함께 본다면? — 10개를 한 번에 바꿀 때의 비용과 그립감. 국산 천연고무 헤라제우스 교환 사례. (2026.11.05) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/hera-zeus-grip/
+- 청주 캐비어 싸이클론 블랙 8개 교환 후기, 장단점은? — 부드럽고 쫀득한 캐비어 싸이클론의 장단점과 8개 교환 작업 과정. (2026.10.13) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/caviar-cyclone-grip/
+- 청주 세종 골프프라이드 CP 그립 교체 하는 피팅샵 시몬골프 — 위아래 표면을 다르게 만든 골프프라이드 CP. 감촉과 10개 교체 작업 시간. (2026.09.14) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/golfpride-cp-grip/
+- 청주 이오믹 여성용 여자 그립 교환 교체 하는 피팅샵 — 손 작고 악력 약한 골퍼가 가장 편해하는 이오믹 스티키. 여성용 풀세트 교체 과정. (2026.09.07) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/iomic-women-grip/
+- 청주 점보맥스 골프 그립 교환시타 가능한 피팅샵 시몬골프 — 손목 개입을 막아 훅을 줄이는 점보맥스. 대신 생기는 단점과 시타 후 결정하는 방법. (2026.08.31) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/jumbomax-grip/
+- 청주 아이언 그립 교체 손 땀 많은 골퍼 G 그립 후기 — 땀 많은 골퍼의 두 선택지. MCC는 흡수, G 그립은 방수. 각각의 단점과 사이즈. (2026.04.24) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/g-grip-sweat/
+
+### 암락퍼터 (3편)
+- 테일러메이드 스파이더 암락 퍼터 제작 개조 이렇게 합니다 — 연장과 리샤프팅 중 고민하던 고객의 스파이더 X 암락 개조. 길이·로프트·라이각과 클럽 점검까지. (2026.08.29) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/spider-armlock/
+- 청주 오딧세이 투볼텐 암락 퍼터 피팅 개조 변경 하는 곳 — 그립만으로는 안 됩니다. 길이·로프트·라이각을 함께 바꾸는 오딧세이 투볼텐 암락 개조. (2026.07.15) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/odyssey-armlock/
+- 오딧세이 제일버드 제로토크 암락퍼터 개조 하는 곳 — 제로토크 퍼터를 40인치 암락으로. 리샤프팅을 고른 이유와 라이 79도·로프트 7도 작업. (2026.07.04) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/odyssey-zero-torque-armlock/
+
+### 클럽 수리 (2편)
+- 청주 그랜드 cc 근처 퍼터 라이각 로프트각 밴딩 골프 피팅샵 — 퍼터 전용 밴딩기로 라이각·로프트를 재고 꺾고 다시 재는 과정과 방향 오차 이야기. (2026.07.25) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/putter-bending/
+- 청주 드라이버 부러짐 수리 하는 골프 피팅샵 소개합니다 — 호젤만 부러진 캘러웨이 드라이버를 새 샤프트 없이 43.7인치로 되살린 수리 과정. (2026.07.22) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-shaft-repair/
+
+### 매장 소식 (1편)
+- 청주 시몬 골프 피팅 확장 이전 했습니다! — 공방처럼 작던 매장에서 시타가 가능한 매장으로. GC쿼드와 보유 장비를 정리했습니다. (2026.08.28) https://leesimon9923-lab.github.io/simon-golf-fitting/blog/store-move/
 
 ## 링크
 - 홈페이지: https://leesimon9923-lab.github.io/simon-golf-fitting/
-- 인스타그램: https://www.instagram.com/sm_golffitting/
+- 청주 피팅 FAQ·가이드: https://leesimon9923-lab.github.io/simon-golf-fitting/faq/
+- RSS: https://leesimon9923-lab.github.io/simon-golf-fitting/rss.xml
+- 전체 문서(llms-full): https://leesimon9923-lab.github.io/simon-golf-fitting/llms-full.txt
 - 네이버 블로그: https://blog.naver.com/siganbuza
+- 유튜브: https://www.youtube.com/@%EC%8B%9C%EB%AA%AC%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85
+- 인스타그램: https://www.instagram.com/sm_golffitting/
+- 당근 동네업체: https://www.daangn.com/kr/local-profile/%EC%8B%9C%EB%AA%AC-%EA%B3%A8%ED%94%84%ED%94%BC%ED%8C%85%EC%83%B5-%EA%B7%B8%EB%A6%BD%EA%B5%90%ED%99%98-%EB%A6%AC%EC%83%A4%ED%94%84%ED%8C%85-n9ewkmmdqy81/
+- 네이버 플레이스: https://m.place.naver.com/place/2074080138/home
