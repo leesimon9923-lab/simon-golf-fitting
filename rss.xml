@@ -4,15 +4,55 @@
     <title>시몬골프피팅 칼럼·블로그</title>
     <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/</link>
     <atom:link href="https://leesimon9923-lab.github.io/simon-golf-fitting/rss.xml" rel="self" type="application/rss+xml"/>
-    <description>청주 시몬골프피팅이 매장에서 직접 측정하고 작업한 기록. 샤프트·로프트·그립·길이·암락퍼터·클럽 수리 29편.</description>
+    <description>청주 시몬골프피팅이 매장에서 직접 측정하고 작업한 기록. 샤프트·로프트·그립·길이·암락퍼터·클럽 수리 34편.</description>
     <language>ko-KR</language>
     <copyright>시몬골프피팅</copyright>
-    <lastBuildDate>Sun, 29 Nov 2026 22:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 23:58:00 +0900</lastBuildDate>
     <image>
       <url>https://leesimon9923-lab.github.io/simon-golf-fitting/img/owner.jpg</url>
       <title>시몬골프피팅</title>
       <link>https://leesimon9923-lab.github.io/simon-golf-fitting/</link>
     </image>
+    <item>
+      <title>내 드라이버, 줄여야 할까? 다섯 가지로 확인하는 방법</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-length-diagnosis/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-length-diagnosis/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:56:00 +0900</pubDate>
+      <category>골프 피팅 칼럼</category>
+      <description>기성품 46인치와 PGA 평균 44.5인치. 줄여야 하는 신호 5가지와 1인치 커팅 시 스윙웨이트 6포인트·헤드 6g 계산.</description>
+    </item>
+    <item>
+      <title>벤투스 샤프트, 사기 전에 확인할 6가지</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/ventus-spec-check/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/blog/ventus-spec-check/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:55:00 +0900</pubDate>
+      <category>골프 피팅 칼럼</category>
+      <description>투어 드라이버 샤프트 사용률 46.6% 1위. 같은 6S도 블랙 66g·레드 67.5g, 블루 5S와 6S는 7g 차이.</description>
+    </item>
+    <item>
+      <title>디섐보가 점보맥스 그립을 쓰는 이유와 자가 진단법</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/jumbomax-grip-diagnosis/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/blog/jumbomax-grip-diagnosis/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:54:00 +0900</pubDate>
+      <category>골프 피팅 칼럼</category>
+      <description>손가락 통증에서 시작된 점보맥스. 두꺼운 그립이 바꾸는 세 가지와 효과 보는 사람·권하지 않는 사람.</description>
+    </item>
+    <item>
+      <title>5S vs 6S, 볼스피드 65여도 답이 갈리는 이유</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/shaft-5s-vs-6s/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/blog/shaft-5s-vs-6s/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:53:00 +0900</pubDate>
+      <category>골프 피팅 칼럼</category>
+      <description>5S에서 6S로 갈 때 실제 차이는 7g일 수 있습니다. 묵직함과 버거움을 나누는 기준과 5X 비교 순서.</description>
+    </item>
+    <item>
+      <title>드라이버 9도 vs 10.5도, 갈리는 건 어택앵글입니다</title>
+      <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft-9-vs-105/</link>
+      <guid isPermaLink="true">https://leesimon9923-lab.github.io/simon-golf-fitting/blog/driver-loft-9-vs-105/</guid>
+      <pubDate>Sun, 29 Nov 2026 23:52:00 +0900</pubDate>
+      <category>골프 피팅 칼럼</category>
+      <description>9도가 6.4~13m 더 나간 조건과 10.5도가 8.2m 더 나간 조건. 백스핀 1,800·3,000 기준과 슬리브 함정.</description>
+    </item>
     <item>
       <title>청주 미오야마 드라이버 샤프트 입고 시타 가능, 가벼운데 강도까지 놀랍습니다</title>
       <link>https://leesimon9923-lab.github.io/simon-golf-fitting/blog/miyoyama-shaft/</link>

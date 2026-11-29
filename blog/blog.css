@@ -106,3 +106,20 @@ footer p+p{margin-top:8px}
 /* no-photo card placeholder */
 .pcard .thumb.ph{display:grid;place-items:center;background:linear-gradient(135deg,#eaf4ff 0%,#d7ebff 100%)}
 .pcard .thumb.ph span{color:#7ba6cd;font-weight:800;font-size:15px;letter-spacing:.2px}
+
+/* long-form column typography (2026-11) */
+.prose h2{margin:46px 0 16px;font-size:23px;line-height:1.45;color:#12212e;letter-spacing:-.3px}
+.prose h3{margin:30px 0 10px;font-size:19px;line-height:1.5;color:#1b2f42}
+.prose ul,.prose ol{margin:0 0 20px;padding-left:22px}
+.prose li{margin:0 0 8px}
+.prose .tw{overflow-x:auto;margin:26px 0}
+.prose table{width:100%;min-width:420px;border-collapse:collapse;font-size:15.5px;line-height:1.6}
+.prose th,.prose td{border:1px solid #e1e9f1;padding:10px 12px;text-align:left;vertical-align:top}
+.prose th{background:#f3f8fd;font-weight:700;color:#1b2f42;white-space:nowrap}
+.prose .small{font-size:14.5px;color:#6b7a88;line-height:1.7}
+@media (max-width:640px){
+ .prose h2{font-size:20.5px;margin:38px 0 12px}
+ .prose h3{font-size:17.5px}
+ .prose table{font-size:14px}
+ .prose th,.prose td{padding:8px 9px}
+}
