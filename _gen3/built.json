@@ -488,7 +488,7 @@
   ],
   "thumb": "224465819933/01.jpg",
   "card": "224465819933/card.jpg",
-  "nimg": 10
+  "nimg": 11
  },
  {
   "slug": "golfpride-cp-grip",
@@ -640,15 +640,17 @@
   "date": "2026-11-29",
   "time": "23:51",
   "logs": [],
-  "imgs_from": [],
+  "imgs_from": [
+   "224418550878"
+  ],
   "related": [
    "driver-length-caution",
    "amateur-driver-length",
    "driver-loft"
   ],
-  "thumb": null,
-  "card": null,
-  "nimg": 0
+  "thumb": "224418550878/01.jpg",
+  "card": "224418550878/card.jpg",
+  "nimg": 7
  },
  {
   "slug": "ventus-spec-check",
@@ -667,15 +669,17 @@
   "date": "2026-11-29",
   "time": "23:52",
   "logs": [],
-  "imgs_from": [],
+  "imgs_from": [
+   "224432813029"
+  ],
   "related": [
    "ventus-tr",
    "miyoyama-shaft",
    "shaft-5s-vs-6s"
   ],
-  "thumb": null,
-  "card": null,
-  "nimg": 0
+  "thumb": "224432813029/01.jpg",
+  "card": "224432813029/card.jpg",
+  "nimg": 5
  },
  {
   "slug": "jumbomax-grip-diagnosis",
@@ -694,15 +698,17 @@
   "date": "2026-11-29",
   "time": "23:53",
   "logs": [],
-  "imgs_from": [],
+  "imgs_from": [
+   "224396039419"
+  ],
   "related": [
    "jumbomax-grip",
    "grip-thickness",
    "caviar-cyclone-grip"
   ],
-  "thumb": null,
-  "card": null,
-  "nimg": 0
+  "thumb": "224396039419/01.jpg",
+  "card": "224396039419/card.jpg",
+  "nimg": 7
  },
  {
   "slug": "shaft-5s-vs-6s",
@@ -721,15 +727,17 @@
   "date": "2026-11-29",
   "time": "23:54",
   "logs": [],
-  "imgs_from": [],
+  "imgs_from": [
+   "224439065995"
+  ],
   "related": [
    "ventus-spec-check",
    "iron-shaft-40",
    "driver-length-diagnosis"
   ],
-  "thumb": null,
-  "card": null,
-  "nimg": 0
+  "thumb": "224439065995/01.jpg",
+  "card": "224439065995/card.jpg",
+  "nimg": 3
  },
  {
   "slug": "driver-loft-9-vs-105",
@@ -748,15 +756,17 @@
   "date": "2026-11-29",
   "time": "23:55",
   "logs": [],
-  "imgs_from": [],
+  "imgs_from": [
+   "224186610482"
+  ],
   "related": [
    "driver-loft",
    "driver-sleeve",
    "driver-length-diagnosis"
   ],
-  "thumb": null,
-  "card": null,
-  "nimg": 0
+  "thumb": "224186610482/01.jpg",
+  "card": "224186610482/card.jpg",
+  "nimg": 5
  },
  {
   "slug": "putter-bending",
@@ -1145,7 +1155,7 @@
   ],
   "thumb": "224295851321/01.jpg",
   "card": "224295851321/card.jpg",
-  "nimg": 10
+  "nimg": 11
  },
  {
   "slug": "iron-reshaft-checklist",
@@ -1207,7 +1217,7 @@
   ],
   "thumb": "224150049123/01.jpg",
   "card": "224150049123/card.jpg",
-  "nimg": 5
+  "nimg": 6
  },
  {
   "slug": "srixon-zxi7-reshaft",
@@ -1396,7 +1406,7 @@
   ],
   "thumb": "224158168115/01.jpg",
   "card": "224158168115/card.jpg",
-  "nimg": 7
+  "nimg": 8
  },
  {
   "slug": "dg-iron-shaft",
@@ -1427,7 +1437,7 @@
   ],
   "thumb": "224067085273/01.jpg",
   "card": "224067085273/card.jpg",
-  "nimg": 5
+  "nimg": 6
  },
  {
   "slug": "ns-pro-iron-reshaft",
