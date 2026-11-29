@@ -83,7 +83,7 @@ def ensure_images(log):
     items = post_images(log)
     # 새로 옮기는 글은 사진을 8장까지만 (페이지 무게·저장소 크기)
     if fresh:
-        items = items[:8]
+        items = items[:6]
     for src, i in items:
         if '%s/%02d' % (log, i) in SKIP:
             continue
@@ -129,8 +129,27 @@ def figure(path, h1):
             % (path, esc(h1)))
 
 
+def small(rel):
+    """갤러리용 480px 이미지"""
+    log, name = rel.split('/')
+    dest_rel = '%s/g%s' % (log, name)
+    dest = os.path.join(IMG, dest_rel)
+    src = os.path.join(IMG, rel)
+    if os.path.exists(dest) and os.path.getmtime(dest) >= os.path.getmtime(src):
+        return dest_rel
+    try:
+        im = Image.open(src)
+        if im.width > 480:
+            im = im.resize((480, round(im.height * 480 / im.width)), Image.LANCZOS)
+        im.convert('RGB').save(dest, 'JPEG', quality=78, optimize=True, progressive=True)
+        return dest_rel
+    except Exception as e:
+        print('  ! small fail', rel, e)
+        return rel
+
+
 def gallery(paths, h1):
-    inner = ''.join('<img src="../img/%s" alt="%s 작업 사진" loading="lazy">' % (p, esc(h1)) for p in paths)
+    inner = ''.join('<img src="../img/%s" alt="%s 작업 사진" loading="lazy">' % (small(p), esc(h1)) for p in paths)
     return '<div class="gal">%s</div>' % inner
 
 
@@ -257,6 +276,8 @@ def build():
         p['imgs'] = []
         for log in p.get('imgs_from') or p['logs']:
             p['imgs'] += ensure_images(log)
+        if len(p['imgs']) > 12:
+            p['imgs'] = p['imgs'][:12]
         p['thumb'] = p['imgs'][0] if p['imgs'] else None
         p['card'] = make_card(p['thumb']) if p['thumb'] else None
     for p in posts:
