@@ -278,7 +278,7 @@ def build():
             p['imgs'] += ensure_images(log)
         if len(p['imgs']) > 12:
             p['imgs'] = p['imgs'][:12]
-        p['thumb'] = p['imgs'][0] if p['imgs'] else None
+        p['thumb'] = p.get('thumb_img') or (p['imgs'][0] if p['imgs'] else None)
         p['card'] = make_card(p['thumb']) if p['thumb'] else None
     for p in posts:
         body = p['body']

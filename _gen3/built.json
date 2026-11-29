@@ -488,7 +488,7 @@
   ],
   "thumb": "224465819933/01.jpg",
   "card": "224465819933/card.jpg",
-  "nimg": 11
+  "nimg": 10
  },
  {
   "slug": "golfpride-cp-grip",
@@ -672,12 +672,13 @@
   "imgs_from": [
    "224432813029"
   ],
+  "thumb_img": "224432813029/03.jpg",
   "related": [
    "ventus-tr",
    "miyoyama-shaft",
    "shaft-5s-vs-6s"
   ],
-  "thumb": "224432813029/01.jpg",
+  "thumb": "224432813029/03.jpg",
   "card": "224432813029/card.jpg",
   "nimg": 5
  },
@@ -1155,7 +1156,7 @@
   ],
   "thumb": "224295851321/01.jpg",
   "card": "224295851321/card.jpg",
-  "nimg": 11
+  "nimg": 10
  },
  {
   "slug": "iron-reshaft-checklist",
@@ -1217,7 +1218,7 @@
   ],
   "thumb": "224150049123/01.jpg",
   "card": "224150049123/card.jpg",
-  "nimg": 6
+  "nimg": 5
  },
  {
   "slug": "srixon-zxi7-reshaft",
@@ -1406,7 +1407,7 @@
   ],
   "thumb": "224158168115/01.jpg",
   "card": "224158168115/card.jpg",
-  "nimg": 8
+  "nimg": 7
  },
  {
   "slug": "dg-iron-shaft",
@@ -1437,7 +1438,7 @@
   ],
   "thumb": "224067085273/01.jpg",
   "card": "224067085273/card.jpg",
-  "nimg": 6
+  "nimg": 5
  },
  {
   "slug": "ns-pro-iron-reshaft",
