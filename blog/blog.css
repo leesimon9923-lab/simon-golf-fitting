@@ -55,7 +55,8 @@ article .meta{color:#999;font-size:15px;margin-top:14px;padding-bottom:26px;bord
 .prose blockquote{margin:30px 0;padding:22px 26px;background:var(--soft);border-left:4px solid var(--blue);border-radius:0 12px 12px 0;color:#2b3a48;font-size:17px;line-height:1.8}
 .prose blockquote p{margin:0}
 .prose figure{margin:30px 0}
-.prose figure img{width:100%;border-radius:14px;border:1px solid var(--line)}
+.prose figure{display:flex;justify-content:center}
+.prose figure img{width:auto;max-width:100%;max-height:78vh;border-radius:14px;border:1px solid var(--line)}
 .prose hr{border:0;border-top:1px solid var(--line);margin:40px 0}
 .videonote{font-size:15px;color:#55708a;background:#eaf4ff;border-radius:12px;padding:14px 18px;margin:0 0 20px}
 .videonote a{color:var(--blue-d);text-decoration:underline;text-underline-offset:3px}
