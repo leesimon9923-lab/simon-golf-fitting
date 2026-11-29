@@ -322,7 +322,7 @@ def build():
             {"@type": "ListItem", "position": 3, "name": p['h1'], "item": url}]}
         rel = [x for x in posts if x['slug'] in p.get('related', [])]
         rel = rel[:3]
-        rel_html = related_block([card_html(r) for r in rel]) if rel else ''
+        rel_html = related_block([card_html(r, '../') for r in rel]) if rel else ''
         orig = p.get('origin') or []
         if not orig and p['logs']:
             orig = ['https://blog.naver.com/siganbuza/' + p['logs'][0]]
