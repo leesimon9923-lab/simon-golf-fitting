@@ -266,6 +266,7 @@ def build():
         'shaft-5s-vs-6s': ['ventus-spec-check', 'iron-shaft-40', 'driver-length-diagnosis'],
         'driver-loft-9-vs-105': ['driver-loft', 'driver-sleeve', 'driver-length-diagnosis'],
     }
+    ORIG = {b['slug'] for b in json.load(open(os.path.join(ROOT, '_gen3', 'legacy_built.json'), encoding='utf-8'))}
     for p in posts:
         if not p.get('related'):
             p['related'] = DEFAULT_RELATED.get(p['slug'], [])
@@ -276,8 +277,9 @@ def build():
         p['imgs'] = []
         for log in p.get('imgs_from') or p['logs']:
             p['imgs'] += ensure_images(log)
-        if len(p['imgs']) > 12:
-            p['imgs'] = p['imgs'][:12]
+        cap = 24 if p['slug'] in ORIG else 12
+        if len(p['imgs']) > cap:
+            p['imgs'] = p['imgs'][:cap]
         p['thumb'] = p.get('thumb_img') or (p['imgs'][0] if p['imgs'] else None)
         p['card'] = make_card(p['thumb']) if p['thumb'] else None
     for p in posts:
